@@ -1,0 +1,153 @@
+body{
+    background-color: #000000;
+    margin: 0;
+}
+
+.Frase{
+    font-family: "Honk", sans-serif;
+    font-size: 30px;
+    color: rgba(255, 255, 255, 0.808);
+    padding: 2px;
+    text-align: center;
+}
+
+.Menu{
+    margin: 0;
+    font-family: "Bebas Neue", sans-serif;
+    color: rgba(255, 255, 255, 0.808);
+    background: #000000;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 2px;
+}
+
+.Menu-izquierda, .Menu-derecha {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Menu a {
+    color: rgba(255, 255, 255, 0.808);
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+.Menu a:hover {
+    background-color: rgba(255, 255, 255, 0.808);
+    color: rgb(11, 0, 19);
+}
+
+.coleccion{
+padding:5px;
+text-align:center;
+}
+
+.seguimiento{
+    text-align: center;
+    margin-left: 250px;
+    margin-right: 250px;
+    margin-bottom: 100px;
+    font-family: "Bebas Neue", sans-serif;
+    color: rgba(255, 255, 255, 0.808);
+    background: rgb(17, 17, 17);
+    padding: 10px;
+    font-size: 22px;
+    border-radius: 10px;
+    border-color: #3b18ff;
+    border: 2px solid;
+}
+
+.contenedor-productos{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.productos{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.producto{
+background:rgb(17, 17, 17);
+color: white;
+font-family: "Bebas Neue", sans-serif;
+width:250px;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(31, 3, 58, 0.3);
+transition:transform 0.3s;
+}
+
+.producto:hover{
+transform:scale(1.05);
+}
+
+.producto img{
+width:100%;
+border-radius:10px;
+}
+.precio{
+font-weight:bold;
+color:#2cf01a;
+font-size:18px;
+}
+
+.productos button{
+    width: 100%;
+    height: 40px;
+    margin-top: 10px;
+    border: none;
+    background-color: rgb(0, 248, 12);
+    color: rgb(11, 0, 19);
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Bebas Neue', Courier, monospace;
+}
+.productos button:hover{
+    background-color: rgb(0, 200, 10);
+    color: rgb(11, 0, 19);
+    transition: background-color 0.3s ease;
+}
+
+.frase2{
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 250px;
+    margin-right: 250px;
+    margin-bottom: 100px;
+    font-family: "Bebas Neue", sans-serif;
+    color: rgba(255, 255, 255, 0.808);
+    background: rgb(17, 17, 17);
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: 40px;
+    border-radius: 10px;
+    border-color: #3b18ff;
+    border: 2px solid;
+}
+.Creditos{
+    margin: 0;
+    font-family: "Bebas Neue", sans-serif;
+    color: rgba(255, 255, 255, 0.808);
+    background: #000000;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
